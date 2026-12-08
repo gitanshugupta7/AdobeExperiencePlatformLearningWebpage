@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free, independent, use-case-driven learning playbook for Adobe Experience Platform, Web SDK, Real-Time CDP and Customer Journey Analytics.">
+<meta name="theme-color" content="#111114">
+<title>Experience Architect | Learn by building.</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script defer src="content.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout">
+<aside id="sidebar" class="sidebar">
+ <a href="#home" class="brand"><img src="favicon.svg" alt="" width="42" height="42"><span>experience<span class="brand-accent">.</span><br><b>architect</b></span></a>
+ <div class="workspace-label">INDEPENDENT LEARNING PROJECT</div>
+ <nav aria-label="Main navigation">
+  <small>WORKSPACE</small>
+  <a href="#home" data-nav="home"><span class="nav-icon">⌂</span> Overview</a>
+  <a href="#cases" data-nav="cases"><span class="nav-icon">▤</span> Use cases <span class="nav-count">14</span></a>
+  <a href="#labs" data-nav="labs"><span class="nav-icon">⌁</span> Practice lab <span class="nav-count">5</span></a>
+  <a href="#drills" data-nav="drills"><span class="nav-icon">◇</span> Skill drills</a>
+  <small>YOUR LEARNING</small>
+  <a href="#saved" data-nav="saved"><span class="nav-icon">☆</span> Saved cases</a>
+  <a href="#progress" data-nav="progress"><span class="nav-icon">◉</span> My progress</a>
+  <small>REFERENCE</small>
+  <a href="#references" data-nav="references"><span class="nav-icon">▧</span> Knowledge base</a>
+ </nav>
+ <div class="sidebar-bottom">
+ <div class="side-progress"><div class="sp-top"><span>Learning progress</span><strong id="sidePercent">0%</strong></div><div class="meter"><i id="sideBar"></i></div><small id="sideLabel">0 of 14 cases completed</small></div>
+ <div class="privacy"><span class="dot"></span> Local progress · no sign-in</div>
+ </div>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="crumb"><button class="icon-btn mobile-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button><span>LEARNING STUDIO</span><span class="crumb-slash">/</span><strong id="crumb">Overview</strong></div><div class="top-actions"><button class="search-trigger" id="openSearch"><span>⌕</span> Search everything <kbd>Ctrl K</kbd></button><button id="themeToggle" class="icon-btn" title="Toggle color theme" aria-label="Switch to light mode">☀</button></div></header>
+<main id="main" tabindex="-1"></main>
+<footer><div><strong>experience.architect</strong> <span>Independent educational project · Not affiliated with or endorsed by Adobe.</span></div><p>Created using combined practical experience and AI assistance. Use carefully: examples may be incomplete, simplified or outdated. Verify implementation details, licensing, guardrails and security requirements in official Adobe documentation before using them in real environments. Adobe and its product names belong to their respective owners.</p></footer>
+</div></div>
+<dialog id="searchDialog"><div class="dialog-head"><h2>Search the studio</h2><button class="icon-btn" id="closeSearch" aria-label="Close search">✕</button></div><label class="sr-only" for="globalSearch">Search cases, topics and reference materials</label><input id="globalSearch" type="search" placeholder="Search: identity, XDM, consent, CJA…" autocomplete="off"><div id="searchResults" aria-live="polite"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><div class="noscript">This learning studio uses JavaScript for navigation, local progress and simulations. Please enable JavaScript in your browser.</div></noscript>
+</body></html>
